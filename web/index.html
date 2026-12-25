@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Seat Booking</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Trebuchet MS",system-ui,sans-serif;background:#eef0f8;color:#1c1b3a}
+main{max-width:720px;margin:auto;padding:1.5rem 1rem 7rem}h1{margin:0 0 .25rem}
+.stage{background:#1c1b3a;color:#fff;text-align:center;padding:.8rem;border-radius:0 0 50% 50%/0 0 100% 100%;margin:1rem 0 1.5rem}
+.legend{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0}.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}
+.seat{aspect-ratio:1;border:0;border-radius:10px 10px 4px 4px;font:inherit;cursor:pointer;padding:0}
+.free{background:#c9f2d9;color:#0b5d33}.held{background:#ffe08a;color:#6b4e00}.booked{background:#c7c9d6;color:#5b5d70}
+.seat:disabled{cursor:not-allowed}.picked{background:#4338ca;color:#fff}
+.bar{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d5d7e6;padding:.8rem}
+.bar div{max-width:720px;margin:auto;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+input,.btn{font:inherit;padding:.7rem 1rem;border-radius:8px;border:1px solid #b9bcd2}input{flex:1;min-width:140px}
+.btn{background:#4338ca;color:#fff;border-color:#4338ca;cursor:pointer}.btn.alt{background:#fff;color:#4338ca}.btn:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid #f59e0b}
+.note{padding:.8rem 1rem;border-radius:8px;background:#e0e7ff;margin:1rem 0}.note.ok{background:#c9f2d9}.note.bad{background:#ffd9d9}
+.ticket{background:#fff;border-radius:14px;padding:1.5rem;border-top:8px solid #4338ca}.time{font-size:2.5rem;margin:.5rem 0}
+.row{display:flex;flex-wrap:wrap;gap:.6rem}
+@media(max-width:480px){.grid{gap:4px}.seat{font-size:.75rem}}
+</style></head><body><main id="root"></main><script type="module" src="./App.tsx"></script></body></html>
