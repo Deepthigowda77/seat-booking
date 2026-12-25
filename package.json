@@ -1,5 +1,5 @@
 {"name":"seat-booking","type":"module","scripts":{
 "db:push":"drizzle-kit push","db:seed":"bun run server/seed.ts",
-"dev":"bun --hot server/index.ts","race-test":"bun run scripts/race-test.ts"},
+"dev":"bun --hot server/index.ts","race-test":"bun run scripts/race-test.ts","test":"bun test"},
 "dependencies":{"hono":"^4","drizzle-orm":"^0.44","postgres":"^3.4","react":"^19","react-dom":"^19"},
 "devDependencies":{"drizzle-kit":"^0.31","@types/bun":"latest","@types/react":"^19","@types/react-dom":"^19"}}
