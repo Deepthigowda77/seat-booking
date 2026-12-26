@@ -65,5 +65,5 @@ app.post("/payments", async (c) => {
   return c.json(result);
 });
 
-const server = Bun.serve({ port: 3000, routes: { "/": page }, fetch: app.fetch });
+const server = Bun.serve({ hostname: "0.0.0.0", port: Number(process.env.PORT) || 3000, routes: { "/": page }, fetch: app.fetch });
 console.log(`Running on ${server.url}`);
